@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <title>Site JS</title>
+</head>
+
+<body>
+    <header>
+        <img src="img/mobileshop.png" alt="logo">
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Celulares</li>
+                <li>Fale Conosco</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div class="list">
+
+            <div class="item active">
+                <div class="iphone-img">
+                    <img src="img/iphone-pro-max-17.png" alt="">
+                </div>
+                <div class="content">
+                    <p class="cel-information">
+                        Novo
+                    </p>
+                    <h2>
+                        iPhone 17
+                    </h2>
+                    <p class="description">
+                        Conheça o novo iPhone 17. Com linhas elegantes, bordas finas e design resistente em Ceramic Shield 2 na frente, sua beleza dura ainda mais. Para ver e fazer tudo o que gosta na tela Super Retina XDR de 6,3 polegadas5. Mais leveza para navegar e imersão para jogar em ProMotion, com taxa de atualização adaptativa de até 120 Hz. Dê uma voltinha.
+                    </p>
+                    <button class="information">
+                        Saiba Mais
+                    </button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="iphone-img">
+                    <img src="img/galaxy s25.webp" class="samsung-img" alt="">
+                </div>
+                <div class="content">
+                    <p class="cel-information">
+                        Novo
+                    </p>
+                    <h2 class="correcao">
+                        Samsung Galaxy S25
+                    </h2>
+                    <p class="description">
+                        Conheça o Galaxy S25 e o S25+. Um design elegante e premium em uma estrutura de alumínio forte com uma tela imersiva, câmera sofisticada e agora mais fino para uma aderência mais confortável.
+                    </p>
+                    <button class="information">
+                        Saiba Mais
+                    </button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="iphone-img">
+                    <img src="img/xiaomi_15_ultra-removebg-preview.png" alt="">
+                </div>
+                <div class="content">
+                    <p class="cel-information">
+                        Novo
+                    </p>
+                    <h2 class="correcao2">
+                        Xiaomi 15 Ultra
+                    </h2>
+                    <p class="description">
+                        O Xiaomi 15 Ultra é um smartphone Android com características inovadoras que o tornam uma excelente opção para qualquer tipo de utilização, representando um dos melhores dispositivos móveis já feitos. A tela de 6.73 polegadas coloca esse Xiaomi no topo de sua categoria.
+                    </p>
+                    <button class="information">
+                        Saiba Mais
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="arrows">
+            <button><img id="prev" src="img/arrow.png" alt="seta"></button>
+            <button><img id="next" src="img/arrow.png" alt="seta"></button>
+        </div>
+
+        <div class="indicators">
+            <div class="number">01</div>
+            <ul>
+                <li class="active"></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+    </section>
+
+    <script src="./scripts.js"></script>
+</body>
+
+</html>
